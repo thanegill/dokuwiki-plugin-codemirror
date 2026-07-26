@@ -1,7 +1,7 @@
 base   codemirror
 author Albert Gasset (fix by CosmoCode)
 email  albertgasset@fsfe.org
-date   2020-09-05
+date   2026-07-26
 name   CodeMirror plugin
 desc   Editor with syntax highlighting
 url    https://github.com/albertgasset/dokuwiki-plugin-codemirror
