@@ -8,8 +8,6 @@
 
 if(!defined('DOKU_INC')) die();
 
-require_once DOKU_INC . 'inc/parser/parser.php';
-
 class action_plugin_codemirror extends DokuWiki_Action_Plugin {
 
     static $actions = array('edit', 'create', 'source', 'preview',
